@@ -29,7 +29,7 @@ g++ -O2 -o cycle_detector cycle_detector.cpp
 ```bash
 ./cycle_detector
 ```
-
+An .exe version is also located in the repo.
 The program prompts for a filename:
 
 ```
