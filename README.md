@@ -79,6 +79,3 @@ This describes a directed graph on vertices `0..3`, with `graf[i][j] = 1` meanin
 - This is a brute-force backtracking search; for graphs with many vertices and edges, the worst-case runtime can grow quickly, since in principle every possible path of length `k` may need to be explored before ruling a cycle out.
 - Self-loops (`graf[i][i] == 1`) aren't treated specially, but note that a length-1 "cycle" would only be found if `k == 1` and a vertex has a self-loop.
 
-## License
-
-Feel free to use, modify, and distribute this project. Consider adding an explicit license file (e.g. MIT) if you plan to share it publicly.
